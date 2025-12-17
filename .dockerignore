@@ -1,0 +1,18 @@
+# Git metadata
+.git
+.gitignore
+
+# Documentation
+README.md
+LICENSE
+*.md
+
+# Sensitive configuration
+app/.env
+app/configs.yml
+app/.telegram_offset
+
+# OS and IDE artifacts
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,22 @@
+# Environment files (contain secrets)
+app/.env
+
+# User config files (contain project-specific settings)
+app/configs.yml
+
+# Telegram state file
+app/.telegram_offset
+
+# Application logs
+*.log
+logs/
+
+# macOS system files
+.DS_Store
+*/.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo

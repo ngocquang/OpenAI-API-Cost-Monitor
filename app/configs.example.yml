@@ -1,0 +1,6 @@
+proj_project_id_A:
+  name: Project A
+  budget: 100 # USD
+proj_project_id_B:
+  name: Project B
+  budget: 100 # USD

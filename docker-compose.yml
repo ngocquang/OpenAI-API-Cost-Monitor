@@ -1,0 +1,16 @@
+services:
+    openai_monitor:
+        image: openai_monitor:latest
+        build: .
+        container_name: openai_monitor
+        restart: unless-stopped
+        environment:
+            docker: "true"
+        volumes:
+            - ./app:/var/www/html
+        env_file:
+            - ./app/.env
+
+volumes:
+    logs:
+        driver: local

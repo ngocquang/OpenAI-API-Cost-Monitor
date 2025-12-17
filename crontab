@@ -1,0 +1,2 @@
+# Run OpenAI monitor every 5 minutes
+*/5 * * * * php /var/www/html/index.php >> /var/log/cron.log 2>&1
